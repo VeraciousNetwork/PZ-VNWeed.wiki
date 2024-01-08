@@ -6,3 +6,5 @@ After Combining the two types of items to your preferred method, you will now ha
 
 Once you have everything you need, you simply right click the smokable combined item, and click smoke! 
 Careful not to smoke too much or you could get sick!
+
+you can find all the recipes and items that can be made [here](https://github.com/VeraciousNetwork/PZ-VNWeed/wiki/Recipes)
