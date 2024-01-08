@@ -11,3 +11,4 @@ While this guide can mostly help players using the mod, don't shy away from comi
 * [Oil Extraction](https://github.com/VeraciousNetwork/PZ-VNWeed/wiki/Oil-Extraction)
 * [Creating New Strains](https://github.com/VeraciousNetwork/PZ-VNWeed/wiki/Creating-New-Strains)
 * [Creating New Smokable Items](https://github.com/VeraciousNetwork/PZ-VNWeed/wiki/Creating-New-Smokable-Items)
+* [Recipes](https://github.com/VeraciousNetwork/PZ-VNWeed/wiki/Recipes)
